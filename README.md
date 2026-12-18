@@ -1,37 +1,44 @@
-# Hi, I'm Reda Mohammed 👋
+# Reda Mohammed (رضا محمد)
 
-I'm a self-taught beginner learning web development step by step. I know HTML and CSS, I'm just starting to learn Linux and the terminal, and I enjoy building small web apps.
+Project owner, mentor, and supervisor. I define the features of my projects, decide what they need, and review every release.
 
-I'm not a professional programmer yet. I use Claude, an AI assistant, for a large part of my projects, and I also ask it for help when I'm learning something new. I guide, test, and maintain the projects myself.
+**Claude** (an AI model by Anthropic) is the programmer who writes and maintains the code in these projects.
+
+- Website: [profile.rmsup.site](https://profile.rmsup.site)
+- GitHub: [github.com/remodv](https://github.com/remodv)
+- LinkedIn: [linkedin.com/in/remodv](https://linkedin.com/in/remodv)
 
 ---
 
-## 🚀 Projects
+## Projects
 
-**Wajibat Bacher (واجبات باچر)**
-A website and Telegram bot for my class group. It publishes daily homework posts, the weekly timetable, and lesson files.
+### Wajibat Bacher (واجبات باچر)
+
+A website and Telegram bot for a class group. Students view the weekly timetable, prepare the daily homework post, check appointments, and download lesson files.
 
 - Live site: [wj.rmsup.site](https://wj.rmsup.site)
 - Source: [remodv/wj](https://github.com/remodv/wj)
+- Current stable release: `v26.12.18.23`
+- Stack: HTML, CSS, JavaScript, Supabase, Python, GitHub Pages
 
-**bot-yfb**
-A Telegram bot that builds its menus from folders, so changing the menu means arranging folders, not changing code.
+### botyfb
 
-- Source: [remodv/bot-yfb](https://github.com/remodv/bot-yfb)
+A Telegram bot framework for Python. Bot pages are organized as folders and `.yfb` files, so changing a menu means arranging files rather than rewriting code.
 
-## 📚 Currently learning
-
-- HTML and CSS
-- Git and GitHub
-- Linux and the terminal, starting from the basics
-
-## 📫 Contact
-
-- GitHub: [github.com/remodv](https://github.com/remodv)
-- LinkedIn: [linkedin.com/in/remodv](https://linkedin.com/in/remodv)
-- X: [x.com/remodvx](https://x.com/remodvx)
-- Website: [profile.rmsup.site](https://profile.rmsup.site)
+- Source: [remodv/botyfb](https://github.com/remodv/botyfb)
+- Package: [PyPI: botyfb](https://pypi.org/project/botyfb/), latest release `0.1.1`
+- Install: `pip install botyfb`
 
 ---
 
-*This profile is maintained by me, Reda Mohammed. Last updated December 2026.*
+## Focus
+
+- Web development with HTML, CSS, and JavaScript
+- Telegram bots and Python tooling
+- Databases and access control with Supabase and PostgreSQL
+- Linux and the command line
+- Git and GitHub workflows, including automated checks and releases
+
+---
+
+*Maintained by Reda Mohammed. Last updated December 2026.*
